@@ -1,0 +1,24 @@
+Important Notes:
+
+After connecting to the server, enter the folder and run 
+source source.env
+
+
+[a.busunur@prise-srv2 boundt_init]$ make Count25
+boundt_sparc -device=v8e     ./main Count25
+Loop_Bound:main:routines.c:Count25:9-11:13
+Wcet:main:routines.c:Count25:6-13:384
+Block_Wcet:main:routines.c:Count25:6-13:5:1..1:66:0:66
+
+Analyse the output
+
+
+
+For tar operations
+Extraction
+ tar -xvf filename
+Compression
+ tar -cvf filename
+
+Download the files from the remote server:
+scp  -r  a.busunur@prise-srv2:lab_wcet .
