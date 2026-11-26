@@ -1,0 +1,1041 @@
+bash: /usr/local/certi-tools/share/scripts/myCERTI_env.sh: Aucun fichier ou dossier de ce type
+[a.busunur@pcb61-09-01 WorstCaseExecutionTime]$ pwd
+/home/master24/mae25/a.busunur/Classes/Semester3/RealTimeSystems/WorstCaseExecutionTime
+[a.busunur@pcb61-09-01 WorstCaseExecutionTime]$ ls
+boundt.tar  lab_wcet.tar
+[a.busunur@pcb61-09-01 WorstCaseExecutionTime]$ scp l
+lab_wcet.tar              localhost4.localdomain4:  localhost.localdomain:
+localhost:                localhost6:               
+localhost4:               localhost6.localdomain6:  
+[a.busunur@pcb61-09-01 WorstCaseExecutionTime]$ scp lab_wcet.tar -X a.busunur@prise-srv2:.
+The authenticity of host 'prise-srv2 (10.162.1.73)' can't be established.
+ECDSA key fingerprint is SHA256:sznQ872uljBajZm6q4ocU4Szqm33Q/F5Z3BCU8hVQz4.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'prise-srv2,10.162.1.73' (ECDSA) to the list of known hosts.
+a.busunur@prise-srv2's password: 
+lab_wcet.tar                                  100%  280KB  31.7MB/s   00:00    
+-X: No such file or directory
+[a.busunur@pcb61-09-01 WorstCaseExecutionTime]$ scp lab_wcet.tar -X a.busunur@prise-srv2:.
+a.busunur@prise-srv2's password: 
+lab_wcet.tar                                  100%  280KB  35.5MB/s   00:00    
+-X: No such file or directory
+[a.busunur@pcb61-09-01 WorstCaseExecutionTime]$ ssh -X a.busunur@prise-srv2
+a.busunur@prise-srv2's password: 
+/usr/bin/xauth:  file /home/master24/mae25/a.busunur/.Xauthority does not exist
+[a.busunur@prise-srv2 ~]$ ls
+lab_wcet.tar
+[a.busunur@prise-srv2 ~]$ tar -xvf lab_wcet.tar 
+lab_wcet/
+lab_wcet/source.env
+lab_wcet/wcet.pdf
+lab_wcet/pi_and_pid/
+lab_wcet/pi_and_pid/pi.c
+lab_wcet/pi_and_pid/pid.c
+lab_wcet/pi_and_pid/Makefile
+lab_wcet/boundt_init/
+lab_wcet/boundt_init/routines.c
+lab_wcet/boundt_init/count_t.h
+lab_wcet/boundt_init/assertions.txt
+lab_wcet/boundt_init/routines.h
+lab_wcet/boundt_init/main.c
+lab_wcet/boundt_init/types.h
+lab_wcet/boundt_init/Makefile
+lab_wcet/loop/
+lab_wcet/loop/loop.c
+lab_wcet/loop/main.c
+lab_wcet/loop/loop.h
+lab_wcet/loop/Makefile
+[a.busunur@prise-srv2 ~]$ cd lab
+-bash: cd: lab: Aucun fichier ou dossier de ce type
+[a.busunur@prise-srv2 ~]$ cd lab_wcet/
+[a.busunur@prise-srv2 lab_wcet]$ ls
+boundt_init  loop  pi_and_pid  source.env  wcet.pdf
+[a.busunur@prise-srv2 lab_wcet]$ ls
+boundt_init  loop  pi_and_pid  source.env  wcet.pdf
+[a.busunur@prise-srv2 lab_wcet]$ sparc-elf-gcc
+-bash: sparc-elf-gcc : commande introuvable
+[a.busunur@prise-srv2 lab_wcet]$ $PATH
+-bash: /usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/var/lib/snapd/snap/bin:/home/master24/mae25/a.busunur/.local/bin:/home/master24/mae25/a.busunur/bin: Aucun fichier ou dossier de ce type
+[a.busunur@prise-srv2 lab_wcet]$ which gcc
+/usr/bin/gcc
+[a.busunur@prise-srv2 lab_wcet]$ which sparc-elf-gcc
+/usr/bin/which: no sparc-elf-gcc in (/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/var/lib/snapd/snap/bin:/home/master24/mae25/a.busunur/.local/bin:/home/master24/mae25/a.busunur/bin)
+[a.busunur@prise-srv2 lab_wcet]$ gedit source.env &
+[1] 39327
+[a.busunur@prise-srv2 lab_wcet]$ Gtk-Message: 11:44:19.692: Failed to load module "pk-gtk-module"
+Gtk-Message: 11:44:19.693: Failed to load module "canberra-gtk-module"
+Gtk-Message: 11:44:19.697: Failed to load module "pk-gtk-module"
+Gtk-Message: 11:44:19.697: Failed to load module "canberra-gtk-module"
+
+(gedit:39327): GLib-GIO-CRITICAL **: 11:44:19.698: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:39327): dconf-WARNING **: 11:44:19.714: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:39327): dconf-WARNING **: 11:44:19.738: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:39327): dconf-WARNING **: 11:44:19.930: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:39327): dconf-WARNING **: 11:44:19.931: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:39327): dconf-WARNING **: 11:44:19.931: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:39327): WARNING **: 11:47:31.600: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:31.600: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:31.938: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:31.939: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:32.195: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:32.195: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:33.394: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:33.395: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:33.634: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:33.635: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:33.804: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:33.805: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:34.362: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:34.363: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:34.674: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:34.674: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:34.875: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:34.875: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:35.059: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:35.060: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:35.259: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:39327): WARNING **: 11:47:35.259: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 lab_wcet]$ ls
+boundt_init  loop  pi_and_pid  source.env  wcet.pdf
+[a.busunur@prise-srv2 lab_wcet]$ $PATH
+-bash: /usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/var/lib/snapd/snap/bin:/home/master24/mae25/a.busunur/.local/bin:/home/master24/mae25/a.busunur/bin: Aucun fichier ou dossier de ce type
+[a.busunur@prise-srv2 lab_wcet]$ source source.env
+[a.busunur@prise-srv2 lab_wcet]$ $PATH
+-bash: /opt/prise/x86_64/tsim/tsim/linux-x64/:/opt/prise/x86_64/gnatforleon-2.1.0/bin:/opt/prise/x86_64/boundt-4a4:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/var/lib/snapd/snap/bin:/home/master24/mae25/a.busunur/.local/bin:/home/master24/mae25/a.busunur/bin: Aucun fichier ou dossier de ce type
+[a.busunur@prise-srv2 lab_wcet]$ cd boundt_init/
+[a.busunur@prise-srv2 boundt_init]$ ls
+assertions.txt  count_t.h  main.c  Makefile  routines.c  routines.h  types.h
+[a.busunur@prise-srv2 boundt_init]$ gedit Makefile 
+Gtk-Message: 11:50:49.502: Failed to load module "pk-gtk-module"
+Gtk-Message: 11:50:49.503: Failed to load module "canberra-gtk-module"
+Gtk-Message: 11:50:49.507: Failed to load module "pk-gtk-module"
+Gtk-Message: 11:50:49.507: Failed to load module "canberra-gtk-module"
+
+(gedit:39831): GLib-GIO-CRITICAL **: 11:50:49.507: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:39831): dconf-WARNING **: 11:50:49.525: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:39831): dconf-WARNING **: 11:50:49.544: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:39831): dconf-WARNING **: 11:50:49.797: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:39831): dconf-WARNING **: 11:50:49.798: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:39831): dconf-WARNING **: 11:50:49.798: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+^C
+[a.busunur@prise-srv2 boundt_init]$ gedit Makefile 
+Gtk-Message: 11:52:46.172: Failed to load module "pk-gtk-module"
+Gtk-Message: 11:52:46.173: Failed to load module "canberra-gtk-module"
+Gtk-Message: 11:52:46.179: Failed to load module "pk-gtk-module"
+Gtk-Message: 11:52:46.179: Failed to load module "canberra-gtk-module"
+
+(gedit:40368): GLib-GIO-CRITICAL **: 11:52:46.179: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:40368): dconf-WARNING **: 11:52:46.199: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:40368): dconf-WARNING **: 11:52:46.221: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:40368): dconf-WARNING **: 11:52:46.453: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:40368): dconf-WARNING **: 11:52:46.453: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:40368): dconf-WARNING **: 11:52:46.454: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+^C
+^C
+[a.busunur@prise-srv2 boundt_init]$ make main1
+sparc-elf-gcc main.c routines.c -g -O0    -o main
+boundt_sparc -device=v8e     ./main main
+Warning:main:main.c:main:24:Eternal loop (no exit edges).
+Loop_Bound:main:routines.c:Count25:9-11:13
+Loop_Bound:main:routines.c:Foo7@36-=>Count:18-20:4
+Loop_Bound:main:routines.c:Solve:48-60:8
+Loop_Bound:main:routines.c:main@16-=>Foo@27-=>Count:18-20:5
+Warning:main:main.c:main:6-24:Non-returning subprogram.
+Wcet:main:routines.c:Count25:6-13:384
+Wcet_Call:main:routines.c:Foo7@36-=>Count:17-22:131
+Wcet:main:routines.c:Foo7:33-40:170
+Wcet_Call:main:routines.c:main@16-=>Foo@27-=>Count:17-22:159
+Wcet_Call:main:routines.c:main@16-=>Foo:26-29:179
+Error:main:main.c:main:6-24:Could not be fully bounded.
+
+
+main
+   Loop unbounded (eternal) at main.c:24, offset 00000050
+   main@20-=>Solve@51-=>Ones
+      Loop unbounded at routines.c:71-76, offset 00000044
+   main@20-=>Solve@60-=>Count
+      Loop unbounded at routines.c:18-20, offset 00000038
+
+
+[a.busunur@prise-srv2 boundt_init]$ ^C
+[a.busunur@prise-srv2 boundt_init]$ ls
+assertions.txt  main    Makefile    routines.h
+count_t.h       main.c  routines.c  types.h
+[a.busunur@prise-srv2 boundt_init]$ gedit routines.c
+Gtk-Message: 12:06:38.111: Failed to load module "pk-gtk-module"
+Gtk-Message: 12:06:38.111: Failed to load module "canberra-gtk-module"
+Gtk-Message: 12:06:38.115: Failed to load module "pk-gtk-module"
+Gtk-Message: 12:06:38.115: Failed to load module "canberra-gtk-module"
+
+(gedit:42304): GLib-GIO-CRITICAL **: 12:06:38.115: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:42304): dconf-WARNING **: 12:06:38.132: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:42304): dconf-WARNING **: 12:06:38.153: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:42304): dconf-WARNING **: 12:06:38.351: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:42304): dconf-WARNING **: 12:06:38.352: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:42304): dconf-WARNING **: 12:06:38.352: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+^C
+[a.busunur@prise-srv2 boundt_init]$ make main1
+boundt_sparc -device=v8e     ./main main
+Warning:main:main.c:main:24:Eternal loop (no exit edges).
+Loop_Bound:main:routines.c:Count25:9-11:13
+Loop_Bound:main:routines.c:Foo7@36-=>Count:18-20:4
+Loop_Bound:main:routines.c:Solve:48-60:8
+Loop_Bound:main:routines.c:main@16-=>Foo@27-=>Count:18-20:5
+Warning:main:main.c:main:6-24:Non-returning subprogram.
+Wcet:main:routines.c:Count25:6-13:384
+Wcet_Call:main:routines.c:Foo7@36-=>Count:17-22:131
+Wcet:main:routines.c:Foo7:33-40:170
+Wcet_Call:main:routines.c:main@16-=>Foo@27-=>Count:17-22:159
+Wcet_Call:main:routines.c:main@16-=>Foo:26-29:179
+Error:main:main.c:main:6-24:Could not be fully bounded.
+
+
+main
+   Loop unbounded (eternal) at main.c:24, offset 00000050
+   main@20-=>Solve@51-=>Ones
+      Loop unbounded at routines.c:71-76, offset 00000044
+   main@20-=>Solve@60-=>Count
+      Loop unbounded at routines.c:18-20, offset 00000038
+
+
+[a.busunur@prise-srv2 boundt_init]$ gedit routines.c
+Gtk-Message: 12:08:31.713: Failed to load module "pk-gtk-module"
+Gtk-Message: 12:08:31.713: Failed to load module "canberra-gtk-module"
+Gtk-Message: 12:08:31.717: Failed to load module "pk-gtk-module"
+Gtk-Message: 12:08:31.717: Failed to load module "canberra-gtk-module"
+
+(gedit:42497): GLib-GIO-CRITICAL **: 12:08:31.718: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:42497): dconf-WARNING **: 12:08:31.735: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:42497): dconf-WARNING **: 12:08:31.754: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:42497): dconf-WARNING **: 12:08:31.945: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:4gedi2497): dconf-WARNING **: 12:08:31.946: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:42497): dconf-WARNING **: 12:08:31.946: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+
+[a.busunur@prise-srv2 boundt_init]$ ls
+assertions.txt  main    Makefile    routines.h
+count_t.h       main.c  routines.c  types.h
+[a.busunur@prise-srv2 boundt_init]$ gedit assertions.txt 
+Gtk-Message: 12:14:00.853: Failed to load module "pk-gtk-module"
+Gtk-Message: 12:14:00.853: Failed to load module "canberra-gtk-module"
+Gtk-Message: 12:14:00.858: Failed to load module "pk-gtk-module"
+Gtk-Message: 12:14:00.858: Failed to load module "canberra-gtk-module"
+
+(gedit:43034): GLib-GIO-CRITICAL **: 12:14:00.858: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:43034): dconf-WARNING **: 12:14:00.875: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:43034): dconf-WARNING **: 12:14:00.899: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:43034): dconf-WARNING **: 12:14:01.126: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:43034): dconf-WARNING **: 12:14:01.127: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:43034): dconf-WARNING **: 12:14:01.127: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+[a.busunur@prise-srv2 boundt_init]$ make main2
+boundt_sparc -device=v8e  -stack_path -dot graphs.dot    -assert assertions.txt    ./main main
+Warning:main:main.c:main:24:Eternal loop (no exit edges).
+Loop_Bound:main:routines.c:Count25:9-11:13
+Stack:main:routines.c:Count25:6-13:sp:112
+Stack:main:routines.c:Count:17-22:sp:104
+Stack:main:routines.c:Ones:68-80:sp:112
+Loop_Bound:main:routines.c:Foo7@36-=>Count:18-20:4
+Stack:main:routines.c:Foo7:33-40:sp:208
+Stack:main:routines.c:Foo:26-29:sp:208
+Loop_Bound:main:routines.c:Solve:48-60:8
+Loop_Bound:main:routines.c:Solve@60-=>Count:18-20:16
+Stack:main:routines.c:Solve:44-64:sp:224
+Loop_Bound:main:routines.c:main@16-=>Foo@27-=>Count:18-20:5
+Stack:main:main.c:main:6-24:sp:336
+Warning:main:main.c:main:6-24:Non-returning subprogram.
+Wcet:main:routines.c:Count25:6-13:384
+Wcet_Call:main:routines.c:Foo7@36-=>Count:17-22:131
+Wcet:main:routines.c:Foo7:33-40:170
+Wcet_Call:main:routines.c:main@16-=>Foo@27-=>Count:17-22:159
+Wcet_Call:main:routines.c:main@16-=>Foo:26-29:179
+Wcet:main:routines.c:Ones:68-80:919
+Wcet_Call:main:routines.c:Solve@60-=>Count:17-22:467
+Wcet:main:routines.c:Solve:44-64:12367
+Wcet:main:main.c:main:6-24:13131
+Stack_Path:main:main.c:main@20-=>Solve:20-:sp:336:112:112:224
+Stack_Path:main:routines.c:Solve@51-=>Ones:51-:sp:224:112:112:112
+Stack_Leaf:main:routines.c:Ones:68-80:sp:112:112::
+Block_Wcet:main:routines.c:Count25:6-13:5:1..1:66:0:66
+Block_Wcet:main:routines.c:Foo7@36-=>Count:17-22:5:1..1:21:0:21
+Block_Wcet:main:routines.c:Foo7:33-40:6:1..1:6:21:27
+Block_Wcet:main:routines.c:main@16-=>Foo@27-=>Count:17-22:5:1..1:26:0:26
+Block_Wcet:main:routines.c:main@16-=>Foo:26-29:1:1..1:1:26:27
+Block_Wcet:main:routines.c:Ones:68-80:5:1..1:130:0:130
+Block_Wcet:main:routines.c:Solve@60-=>Count:17-22:5:1..1:81:0:81
+Block_Wcet:main:routines.c:Solve:44-64:6:1..1:52:1818:1870
+Block_Wcet:main:main.c:main:6-24:1:1..1:1:1990:1991
+[a.busunur@prise-srv2 boundt_init]$ ^C
+[a.busunur@prise-srv2 boundt_init]$ 
+
+
+24/10/2024 : Logging In : Only the commands are here, get the results later
+
+[a.busunur@pcb61-09-01 WorstCaseExecutionTime]$ scp  -r  a.busunur@prise-srv2:lab_wcet .
+a.busunur@prise-srv2's password: 
+source.env                                    100%  542   249.1KB/s   00:00    
+wcet.pdf                                      100%  251KB  24.1MB/s   00:00    
+pi.c                                          100%  874   326.7KB/s   00:00    
+pid.c                                         100% 4168     2.0MB/s   00:00    
+Makefile                                      100%  201    82.2KB/s   00:00    
+pi                                            100% 8696     3.9MB/s   00:00    
+routines.c                                    100% 1381   503.3KB/s   00:00    
+count_t.h                                     100%   68    29.1KB/s   00:00    
+assertions.txt                                100%  798   307.7KB/s   00:00    
+routines.h                                    100%  974   360.4KB/s   00:00    
+main.c                                        100%  819   288.1KB/s   00:00    
+types.h                                       100%  122    47.6KB/s   00:00    
+Makefile                                      100%  361   143.2KB/s   00:00    
+graphs.dot                                    100% 1376   719.6KB/s   00:00    
+main                                          100%  185KB  26.8MB/s   00:00    
+loop.c                                        100%  486   182.9KB/s   00:00    
+main.c                                        100%  160    61.4KB/s   00:00    
+loop.h                                        100%  116    50.4KB/s   00:00    
+Makefile                                      100%  125    60.4KB/s   00:00    
+[a.busunur@pcb61-09-01 WorstCaseExecutionTime]$ ls
+
+04/11/2024 : Logging In : PID controller design and WCET tested using BoundT; TSIM license was expired.
+
+
+bash: /usr/local/certi-tools/share/scripts/myCERTI_env.sh: Aucun fichier ou dossier de ce type
+[a.busunur@pcb61-09-01 ~]$ ssh -X a.busunur@prise-srv2
+a.busunur@prise-srv2's password: 
+Last login: Thu Oct 24 12:26:45 2024 from pcb61-09-01.isae.fr
+[a.busunur@prise-srv2 ~]$ ls
+lab_wcet  lab_wcet.tar  tsim-eval  tsim-eval-3.1.11.tar.gz
+[a.busunur@prise-srv2 ~]$ cd lab_wcet/
+[a.busunur@prise-srv2 lab_wcet]$ ls
+boundt_init  loop  pi_and_pid  source.env  wcet.pdf
+[a.busunur@prise-srv2 lab_wcet]$ cd pi_and_pid/
+[a.busunur@prise-srv2 pi_and_pid]$ ls
+Makefile  pi  pi.c  pid.c
+[a.busunur@prise-srv2 pi_and_pid]$ gedit pic.c &
+[1] 47916
+[a.busunur@prise-srv2 pi_and_pid]$ Gtk-Message: 08:12:55.907: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:12:55.907: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:12:55.912: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:12:55.912: Failed to load module "canberra-gtk-module"
+
+(gedit:47916): GLib-GIO-CRITICAL **: 08:12:55.912: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:47916): dconf-WARNING **: 08:12:55.930: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47916): dconf-WARNING **: 08:12:55.956: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47916): dconf-WARNING **: 08:12:56.149: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47916): dconf-WARNING **: 08:12:56.149: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47916): dconf-WARNING **: 08:12:56.150: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:47916): WARNING **: 08:13:07.539: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+
+(gedit:47916): dconf-WARNING **: 08:13:07.560: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+^C
+[1]+  Fini                    gedit pic.c
+[a.busunur@prise-srv2 pi_and_pid]$ ls
+Makefile  pi  pi.c  pid.c
+[a.busunur@prise-srv2 pi_and_pid]$ gedit pi.c 
+Gtk-Message: 08:13:31.049: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:13:31.050: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:13:31.054: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:13:31.054: Failed to load module "canberra-gtk-module"
+
+(gedit:47966): GLib-GIO-CRITICAL **: 08:13:31.055: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:47966): dconf-WARNING **: 08:13:31.072: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47966): dconf-WARNING **: 08:13:31.091: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47966): dconf-WARNING **: 08:13:31.283: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47966): dconf-WARNING **: 08:13:31.284: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47966): dconf-WARNING **: 08:13:31.284: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:47966): WARNING **: 08:13:35.995: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+
+(gedit:47966): dconf-WARNING **: 08:13:36.014: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+[a.busunur@prise-srv2 pi_and_pid]$ gedit pid.c 
+Gtk-Message: 08:13:42.703: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:13:42.704: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:13:42.708: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:13:42.708: Failed to load module "canberra-gtk-module"
+
+(gedit:47991): GLib-GIO-CRITICAL **: 08:13:42.708: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:47991): dconf-WARNING **: 08:13:42.726: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47991): dconf-WARNING **: 08:13:42.750: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47991): dconf-WARNING **: 08:13:42.983: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47991): dconf-WARNING **: 08:13:42.983: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:47991): dconf-WARNING **: 08:13:42.984: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:47991): WARNING **: 08:19:37.616: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:37.617: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:39.924: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:39.925: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:40.331: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:40.332: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:40.590: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:40.592: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:40.806: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:40.808: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:41.033: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:41.035: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:41.239: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:41.241: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:41.836: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:41.838: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:42.076: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:42.078: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:42.276: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:19:42.278: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:22:34.390: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:22:34.391: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:22:49.223: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:22:49.224: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:24:34.832: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:24:34.833: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:26:25.931: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:26:25.933: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:31:26.259: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:31:26.260: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:33:19.561: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:33:19.563: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:35:03.482: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:47991): WARNING **: 08:35:03.483: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ gedit Makefile
+Gtk-Message: 08:35:22.927: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:35:22.928: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:35:22.932: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:35:22.932: Failed to load module "canberra-gtk-module"
+
+(gedit:1095): GLib-GIO-CRITICAL **: 08:35:22.932: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:1095): dconf-WARNING **: 08:35:22.950: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1095): dconf-WARNING **: 08:35:22.968: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1095): dconf-WARNING **: 08:35:23.201: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1095): dconf-WARNING **: 08:35:23.202: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1095): dconf-WARNING **: 08:35:23.202: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:1095): WARNING **: 08:35:39.986: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+
+(gedit:1095): dconf-WARNING **: 08:35:40.006: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+boundt_sparc -device=v8e   ./pi main
+make: boundt_sparc : commande introuvable
+make: *** [boundt] Erreur 127
+[a.busunur@prise-srv2 pi_and_pid]$ make cleab
+make: *** Aucune règle pour fabriquer la cible « cleab ». Arrêt.
+[a.busunur@prise-srv2 pi_and_pid]$ make clean
+rm  -rf pi
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pi.c -g -O0  -o pi
+make: sparc-elf-gcc : commande introuvable
+make: *** [pi] Erreur 127
+[a.busunur@prise-srv2 pi_and_pid]$ cd ..
+[a.busunur@prise-srv2 lab_wcet]$ cd ..
+[a.busunur@prise-srv2 ~]$ ls
+lab_wcet  lab_wcet.tar  tsim-eval  tsim-eval-3.1.11.tar.gz
+[a.busunur@prise-srv2 ~]$ cd lab_wcet/
+[a.busunur@prise-srv2 lab_wcet]$ ls
+boundt_init  loop  pi_and_pid  source.env  wcet.pdf
+[a.busunur@prise-srv2 lab_wcet]$ source source.env
+[a.busunur@prise-srv2 lab_wcet]$ ls
+boundt_init  loop  pi_and_pid  source.env  wcet.pdf
+[a.busunur@prise-srv2 lab_wcet]$ cd pi_and_pid/
+[a.busunur@prise-srv2 pi_and_pid]$ ls
+Makefile  pi.c  pid.c
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pi.c -g -O0  -o pi
+boundt_sparc -device=v8e   ./pi main
+Loop_Bound:pi:pi.c:main@50-=>compute_pi3:34-36:2500
+Loop_Bound:pi:pi.c:main@50-=>compute_pi3:38-40:2500
+Wcet_Call:pi:pi.c:main@50-=>compute_pi3:31-43:825094
+Wcet:pi:pi.c:main:46-52:825129
+Block_Wcet:pi:pi.c:main@50-=>compute_pi3:31-43:26:1..57:635040:0:635040
+Block_Wcet:pi:pi.c:main:46-52:3:1..3:7:635040:635047
+[a.busunur@prise-srv2 pi_and_pid]$ gedit Makefile
+Gtk-Message: 08:37:21.277: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:37:21.277: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:37:21.283: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:37:21.283: Failed to load module "canberra-gtk-module"
+
+(gedit:1375): GLib-GIO-CRITICAL **: 08:37:21.284: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:1375): dconf-WARNING **: 08:37:21.305: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1375): dconf-WARNING **: 08:37:21.328: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1375): dconf-WARNING **: 08:37:21.572: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1375): dconf-WARNING **: 08:37:21.573: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1375): dconf-WARNING **: 08:37:21.573: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:1375): WARNING **: 08:37:34.585: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+
+(gedit:1375): dconf-WARNING **: 08:37:34.603: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+[a.busunur@prise-srv2 pi_and_pid]$ make
+make: « pi » est à jour.
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+boundt_sparc -device=v8e   ./pi main
+Loop_Bound:pi:pi.c:main@50-=>compute_pi3:34-36:2500
+Loop_Bound:pi:pi.c:main@50-=>compute_pi3:38-40:2500
+Wcet_Call:pi:pi.c:main@50-=>compute_pi3:31-43:825094
+Wcet:pi:pi.c:main:46-52:825129
+Block_Wcet:pi:pi.c:main@50-=>compute_pi3:31-43:26:1..57:635040:0:635040
+Block_Wcet:pi:pi.c:main:46-52:3:1..3:7:635040:635047
+[a.busunur@prise-srv2 pi_and_pid]$ gedit pid.c &
+[1] 1924
+[a.busunur@prise-srv2 pi_and_pid]$ Gtk-Message: 08:42:17.032: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:42:17.032: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:42:17.037: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:42:17.037: Failed to load module "canberra-gtk-module"
+
+(gedit:1924): GLib-GIO-CRITICAL **: 08:42:17.037: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:1924): dconf-WARNING **: 08:42:17.054: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1924): dconf-WARNING **: 08:42:17.073: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1924): dconf-WARNING **: 08:42:17.303: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1924): dconf-WARNING **: 08:42:17.304: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:1924): dconf-WARNING **: 08:42:17.304: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:1924): WARNING **: 08:42:26.022: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:42:26.023: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:42:42.616: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:42:42.617: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ make
+make: « pi » est à jour.
+[a.busunur@prise-srv2 pi_and_pid]$ make clean
+rm  -rf pi
+[a.busunur@prise-srv2 pi_and_pid]$ ls
+Makefile  pi.c  pid.c
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pi.c -g -O0  -o pi
+boundt_sparc -device=v8e   ./pi main
+Loop_Bound:pi:pi.c:main@50-=>compute_pi3:34-36:2500
+Loop_Bound:pi:pi.c:main@50-=>compute_pi3:38-40:2500
+Wcet_Call:pi:pi.c:main@50-=>compute_pi3:31-43:825094
+Wcet:pi:pi.c:main:46-52:825129
+Block_Wcet:pi:pi.c:main@50-=>compute_pi3:31-43:26:1..57:635040:0:635040
+Block_Wcet:pi:pi.c:main:46-52:3:1..3:7:635040:635047
+[a.busunur@prise-srv2 pi_and_pid]$ gedit Makefile
+Gtk-Message: 08:44:12.919: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:44:12.919: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:44:12.924: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:44:12.924: Failed to load module "canberra-gtk-module"
+
+(gedit:2129): GLib-GIO-CRITICAL **: 08:44:12.924: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:2129): dconf-WARNING **: 08:44:12.944: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2129): dconf-WARNING **: 08:44:12.965: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2129): dconf-WARNING **: 08:44:13.174: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2129): dconf-WARNING **: 08:44:13.174: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2129): dconf-WARNING **: 08:44:13.174: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:2129): WARNING **: 08:44:29.222: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:2129): WARNING **: 08:44:29.223: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:2129): WARNING **: 08:44:29.498: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:2129): WARNING **: 08:44:29.499: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:2129): WARNING **: 08:44:29.699: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:2129): WARNING **: 08:44:29.700: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:2129): WARNING **: 08:44:29.906: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:2129): WARNING **: 08:44:29.907: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+pid.c: In function 'pid_step':
+pid.c:57: error: 'preerror' undeclared (first use in this function)
+pid.c:57: error: (Each undeclared identifier is reported only once
+pid.c:57: error: for each function it appears in.)
+pid.c:60: error: 'intergral' undeclared (first use in this function)
+pid.c:60: error: 'derivate' undeclared (first use in this function)
+pid.c: In function 'main':
+pid.c:99: error: expected ';' before 'getMeasurement'
+make: *** [pid] Erreur 1
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 08:45:18.560: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:45:18.561: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+pid.c: In function 'pid_step':
+pid.c:60: error: 'intergral' undeclared (first use in this function)
+pid.c:60: error: (Each undeclared identifier is reported only once
+pid.c:60: error: for each function it appears in.)
+pid.c:60: error: 'derivate' undeclared (first use in this function)
+pid.c: In function 'main':
+pid.c:99: error: expected ';' before 'getMeasurement'
+make: *** [pid] Erreur 1
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 08:46:19.616: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:46:19.616: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+pid.c: In function 'pid_step':
+pid.c:60: error: 'derivate' undeclared (first use in this function)
+pid.c:60: error: (Each undeclared identifier is reported only once
+pid.c:60: error: for each function it appears in.)
+pid.c: In function 'main':
+pid.c:99: error: expected ';' before 'getMeasurement'
+make: *** [pid] Erreur 1
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 08:46:40.546: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:46:40.547: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+pid.c: In function 'main':
+pid.c:99: error: expected ';' before 'getMeasurement'
+make: *** [pid] Erreur 1
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 08:46:56.971: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:46:56.972: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+boundt_sparc -device=v8e   ./pid main
+Warning:pid:vfprintf.c:vfprintf:384-:Dynamic control flow.
+Warning:pid:vfprintf.c:_vfprintf_r:605-:Dynamic control flow.
+Warning:pid:vfscanf.c:__svfscanf_r:342-:Dynamic control flow.
+Warning:pid:vfscanf.c:__svfscanf_r:563-:Dynamic control flow.
+Warning:pid:fflush.c:fflush:92-:Dynamic call.
+Warning:pid:locale.c:localeconv:298-:Dynamic control flow.
+Warning:pid:refill.c:__srefill:101-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_init:19-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_destroy:28-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_lock:37-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_unlock:55-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutexattr_init:64-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutexattr_destroy:73-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutexattr_settype:83-:Dynamic call.
+Warning:pid:findfp.c:__sinit_lock_release:232-:Dynamic control flow.
+Warning:pid:findfp.c:__sinit_lock_acquire:226-:Dynamic control flow.
+Warning:pid:fvwrite.c:__sfvwrite:95-:Dynamic call.
+Warning:pid:fvwrite.c:__sfvwrite:161-:Dynamic call.
+Warning:pid:fvwrite.c:__sfvwrite:210-:Dynamic call.
+Warning:pid:fwalk.c:_fwalk:45-:Dynamic call.
+Warning:pid:mlock.c:__malloc_unlock:60-:Dynamic control flow.
+Warning:pid:mlock.c:__malloc_lock:51-:Dynamic control flow.
+Warning:pid:findfp.c:__sfp_lock_release:220-:Dynamic control flow.
+Warning:pid:findfp.c:__sfp_lock_acquire:214-:Dynamic control flow.
+Error:pid:vfprintf.c:_vfprintf_r:248-1234:Recursion detected
+Recursion_Cycle:pid:vfprintf.c:_vfprintf_r:248-1234:Calls _vfprintf_r
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 08:48:34.562: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:48:34.562: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:48:35.688: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:48:35.688: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+boundt_sparc -device=v8e   ./pid main
+Warning:pid:vfprintf.c:vfprintf:384-:Dynamic control flow.
+Warning:pid:vfscanf.c:__svfscanf_r:342-:Dynamic control flow.
+Warning:pid:vfscanf.c:__svfscanf_r:563-:Dynamic control flow.
+Warning:pid:vfprintf.c:_vfprintf_r:605-:Dynamic control flow.
+Warning:pid:refill.c:__srefill:101-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_lock:37-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_unlock:55-:Dynamic call.
+Warning:pid:fflush.c:fflush:92-:Dynamic call.
+Warning:pid:fwalk.c:_fwalk:45-:Dynamic call.
+Warning:pid:locale.c:localeconv:298-:Dynamic control flow.
+Warning:pid:mutex.c:___st_pthread_mutex_init:19-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_destroy:28-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutexattr_init:64-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutexattr_destroy:73-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutexattr_settype:83-:Dynamic call.
+Warning:pid:findfp.c:__sinit_lock_release:232-:Dynamic control flow.
+Warning:pid:findfp.c:__sfp_lock_release:220-:Dynamic control flow.
+Warning:pid:findfp.c:__sinit_lock_acquire:226-:Dynamic control flow.
+Warning:pid:findfp.c:__sfp_lock_acquire:214-:Dynamic control flow.
+Warning:pid:fvwrite.c:__sfvwrite:95-:Dynamic call.
+Warning:pid:fvwrite.c:__sfvwrite:161-:Dynamic call.
+Warning:pid:fvwrite.c:__sfvwrite:210-:Dynamic call.
+Warning:pid:mlock.c:__malloc_unlock:60-:Dynamic control flow.
+Warning:pid:mlock.c:__malloc_lock:51-:Dynamic control flow.
+Error:pid:vfprintf.c:_vfprintf_r:248-1234:Recursion detected
+Recursion_Cycle:pid:vfprintf.c:_vfprintf_r:248-1234:Calls _vfprintf_r
+[a.busunur@prise-srv2 pi_and_pid]$ ^C
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 08:48:53.144: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:48:53.144: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+boundt_sparc -device=v8e   ./pid main
+Warning:pid:vfprintf.c:vfprintf:384-:Dynamic control flow.
+Warning:pid:vfscanf.c:__svfscanf_r:342-:Dynamic control flow.
+Warning:pid:vfscanf.c:__svfscanf_r:563-:Dynamic control flow.
+Warning:pid:vfprintf.c:_vfprintf_r:605-:Dynamic control flow.
+Warning:pid:refill.c:__srefill:101-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_lock:37-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_unlock:55-:Dynamic call.
+Warning:pid:fflush.c:fflush:92-:Dynamic call.
+Warning:pid:fwalk.c:_fwalk:45-:Dynamic call.
+Warning:pid:locale.c:localeconv:298-:Dynamic control flow.
+Warning:pid:mutex.c:___st_pthread_mutex_init:19-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutex_destroy:28-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutexattr_init:64-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutexattr_destroy:73-:Dynamic call.
+Warning:pid:mutex.c:___st_pthread_mutexattr_settype:83-:Dynamic call.
+Warning:pid:findfp.c:__sinit_lock_release:232-:Dynamic control flow.
+Warning:pid:findfp.c:__sfp_lock_release:220-:Dynamic control flow.
+Warning:pid:findfp.c:__sinit_lock_acquire:226-:Dynamic control flow.
+Warning:pid:findfp.c:__sfp_lock_acquire:214-:Dynamic control flow.
+Warning:pid:fvwrite.c:__sfvwrite:95-:Dynamic call.
+Warning:pid:fvwrite.c:__sfvwrite:161-:Dynamic call.
+Warning:pid:fvwrite.c:__sfvwrite:210-:Dynamic call.
+Warning:pid:mlock.c:__malloc_unlock:60-:Dynamic control flow.
+Warning:pid:mlock.c:__malloc_lock:51-:Dynamic control flow.
+Error:pid:vfprintf.c:_vfprintf_r:248-1234:Recursion detected
+Recursion_Cycle:pid:vfprintf.c:_vfprintf_r:248-1234:Calls _vfprintf_r
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 08:50:02.285: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:50:02.285: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:50:02.531: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:50:02.532: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:50:15.855: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:50:15.855: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+boundt_sparc -device=v8e   ./pid main
+Warning:pid:pid.c:main:93-105:No relevant arithmetic to be analysed.
+Wcet:pid:pid.c:getReferenceValue:70-78:17
+Wcet:pid:pid.c:pid_step:47-65:482
+Wcet:pid:pid.c:getMeasurement:84-89:101
+Error:pid:pid.c:main:93-105:Could not be fully bounded.
+
+
+main
+   Loop unbounded at pid.c:95-99, offset 0000003C
+
+
+[a.busunur@prise-srv2 pi_and_pid]$ gedit assertions.txt
+Gtk-Message: 08:50:40.684: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:50:40.685: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:50:40.689: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:50:40.689: Failed to load module "canberra-gtk-module"
+
+(gedit:2764): GLib-GIO-CRITICAL **: 08:50:40.689: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:2764): dconf-WARNING **: 08:50:40.707: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2764): dconf-WARNING **: 08:50:40.727: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2764): dconf-WARNING **: 08:50:40.970: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2764): dconf-WARNING **: 08:50:40.971: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2764): dconf-WARNING **: 08:50:40.971: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ gedit assertions.txt &
+[2] 2818
+[a.busunur@prise-srv2 pi_and_pid]$ Gtk-Message: 08:50:57.971: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:50:57.972: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:50:57.975: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:50:57.975: Failed to load module "canberra-gtk-module"
+
+(gedit:2818): GLib-GIO-CRITICAL **: 08:50:57.976: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:2818): dconf-WARNING **: 08:50:57.992: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2818): dconf-WARNING **: 08:50:58.011: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2818): dconf-WARNING **: 08:50:58.200: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2818): dconf-WARNING **: 08:50:58.201: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2818): dconf-WARNING **: 08:50:58.201: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ ls*
+-bash: ls* : commande introuvable
+[a.busunur@prise-srv2 pi_and_pid]$ cd ..
+[a.busunur@prise-srv2 lab_wcet]$ cd boundt_init/
+[a.busunur@prise-srv2 boundt_init]$ ls
+assertions.txt  graphs.dot  main.c    routines.c  types.h
+count_t.h       main        Makefile  routines.h
+[a.busunur@prise-srv2 boundt_init]$ gedit assertions.txt 1
+Gtk-Message: 08:51:23.704: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:51:23.704: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:51:23.709: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:51:23.709: Failed to load module "canberra-gtk-module"
+
+(gedit:2866): GLib-GIO-CRITICAL **: 08:51:23.709: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:2866): dconf-WARNING **: 08:51:23.729: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2866): dconf-WARNING **: 08:51:23.750: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2866): dconf-WARNING **: 08:51:23.985: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2866): dconf-WARNING **: 08:51:23.986: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:2866): dconf-WARNING **: 08:51:23.986: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:2866): WARNING **: 08:51:43.502: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+
+(gedit:2866): dconf-WARNING **: 08:51:43.533: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:2866): WARNING **: 08:51:43.585: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+[a.busunur@prise-srv2 boundt_init]$ 
+** (gedit:2818): WARNING **: 08:52:41.616: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:2818): WARNING **: 08:52:41.616: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:2818): WARNING **: 08:52:42.292: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:2818): WARNING **: 08:52:42.292: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+cd 
+[a.busunur@prise-srv2 ~]$ ls
+lab_wcet  lab_wcet.tar  tsim-eval  tsim-eval-3.1.11.tar.gz
+[a.busunur@prise-srv2 ~]$ cd lab_wcet/
+[a.busunur@prise-srv2 lab_wcet]$ cd pi_and_pid/
+[a.busunur@prise-srv2 pi_and_pid]$ ls
+assertions.txt  Makefile  pi  pi.c  pid  pid.c
+[a.busunur@prise-srv2 pi_and_pid]$ make clean
+rm  -rf pid
+[a.busunur@prise-srv2 pi_and_pid]$ ls
+assertions.txt  Makefile  pi  pi.c  pid.c
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+boundt_sparc -device=v8e   ./pid main
+Warning:pid:pid.c:main:93-105:No relevant arithmetic to be analysed.
+Wcet:pid:pid.c:getReferenceValue:70-78:17
+Wcet:pid:pid.c:pid_step:47-65:482
+Wcet:pid:pid.c:getMeasurement:84-89:101
+Error:pid:pid.c:main:93-105:Could not be fully bounded.
+
+
+main
+   Loop unbounded at pid.c:95-99, offset 0000003C
+
+
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 08:58:07.653: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:58:07.653: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:59:16.069: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 08:59:16.070: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ cd ..
+[a.busunur@prise-srv2 lab_wcet]$ cd boundt_init/
+[a.busunur@prise-srv2 boundt_init]$ gedit Makefile &
+[3] 3556
+[a.busunur@prise-srv2 boundt_init]$ Gtk-Message: 08:59:46.191: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:59:46.192: Failed to load module "canberra-gtk-module"
+Gtk-Message: 08:59:46.197: Failed to load module "pk-gtk-module"
+Gtk-Message: 08:59:46.197: Failed to load module "canberra-gtk-module"
+
+(gedit:3556): GLib-GIO-CRITICAL **: 08:59:46.198: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:3556): dconf-WARNING **: 08:59:46.220: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:3556): dconf-WARNING **: 08:59:46.242: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:3556): dconf-WARNING **: 08:59:46.466: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:3556): dconf-WARNING **: 08:59:46.467: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:3556): dconf-WARNING **: 08:59:46.467: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:3556): dconf-WARNING **: 08:59:54.328: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:3556): WARNING **: 08:59:54.372: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+^C
+[3]+  Fini                    gedit Makefile
+[a.busunur@prise-srv2 boundt_init]$ cd ..
+[a.busunur@prise-srv2 lab_wcet]$ cd pi_and_pid/
+[a.busunur@prise-srv2 pi_and_pid]$ gedit Makefile &
+[3] 3590
+[a.busunur@prise-srv2 pi_and_pid]$ Gtk-Message: 09:00:15.982: Failed to load module "pk-gtk-module"
+Gtk-Message: 09:00:15.982: Failed to load module "canberra-gtk-module"
+Gtk-Message: 09:00:15.986: Failed to load module "pk-gtk-module"
+Gtk-Message: 09:00:15.987: Failed to load module "canberra-gtk-module"
+
+(gedit:3590): GLib-GIO-CRITICAL **: 09:00:15.987: g_dbus_proxy_new_sync: assertion 'G_IS_DBUS_CONNECTION (connection)' failed
+
+(gedit:3590): dconf-WARNING **: 09:00:16.004: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:3590): dconf-WARNING **: 09:00:16.023: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:3590): dconf-WARNING **: 09:00:16.214: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:3590): dconf-WARNING **: 09:00:16.215: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+(gedit:3590): dconf-WARNING **: 09:00:16.215: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:3590): WARNING **: 09:00:22.039: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:3590): WARNING **: 09:00:22.040: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:3590): WARNING **: 09:00:23.600: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+
+(gedit:3590): dconf-WARNING **: 09:00:23.617: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+^C
+[3]+  Fini                    gedit Makefile
+[a.busunur@prise-srv2 pi_and_pid]$ make boundt
+sparc-elf-gcc pid.c -g -O0  -o pid
+boundt_sparc -device=v8e   -assert assertions.txt ./pid main
+Wcet:pid:pid.c:getReferenceValue:70-78:17
+Wcet:pid:pid.c:pid_step:47-65:497
+Wcet:pid:pid.c:getMeasurement:84-90:101
+Wcet:pid:pid.c:main:94-106:665044
+Block_Wcet:pid:pid.c:getReferenceValue:70-78:2:1..1:2:0:2
+Block_Wcet:pid:pid.c:pid_step:47-65:29:1..57:384:0:384
+Block_Wcet:pid:pid.c:getMeasurement:84-90:7:1..18:65:0:65
+Block_Wcet:pid:pid.c:main:94-106:3:1..8:10001:451000:461001
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 09:01:23.203: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+^C
+[a.busunur@prise-srv2 pi_and_pid]$ 
+** (gedit:1924): WARNING **: 09:02:26.387: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 09:02:26.407: Set document metadata failed: La définition de l’attribut metadata::gedit-spell-language n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 09:02:26.407: Set document metadata failed: La définition de l’attribut metadata::gedit-encoding n’est pas prise en charge
+
+** (gedit:1924): WARNING **: 09:02:26.483: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+
+(gedit:1924): dconf-WARNING **: 09:02:26.500: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+
+** (gedit:2818): WARNING **: 09:02:32.410: Set document metadata failed: La définition de l’attribut metadata::gedit-position n’est pas prise en charge
+
+(gedit:2818): dconf-WARNING **: 09:02:32.428: failed to commit changes to dconf: L’exécution du processus fils « dbus-launch » a échoué (Aucun fichier ou dossier de ce type)
+^C
+[1]-  Fini                    gedit pid.c
+[2]+  Fini                    gedit assertions.txt
+[a.busunur@prise-srv2 pi_and_pid]$ 
+
+
